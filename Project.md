@@ -62,6 +62,9 @@
  
 
 
-Ссылка на "easybacklog.com": https://easybacklog.com/accounts/28174/backlogs/313263
-ссылка на GitHub.com: https://github.com/kodirjon/DAKYK
+Ссылки на:
+ 
+easybacklog.com: https://easybacklog.com/accounts/28174/backlogs/313263
+
+GitHub.com: https://github.com/kodirjon/DAKYK
 
